@@ -40,7 +40,7 @@ const contactInfo = [
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
     const data = {
@@ -50,7 +50,8 @@ export default function ContactPage() {
       company: (form.elements.namedItem("company") as HTMLInputElement).value,
       message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
     };
-    await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+    const body = `Họ tên: ${data.name}\nEmail: ${data.email}\nSĐT: ${data.phone || "—"}\nCông ty: ${data.company || "—"}\n\n${data.message}`;
+    window.location.href = `mailto:hello@syncflow.vn?subject=${encodeURIComponent("Đăng ký demo SyncFlow")}&body=${encodeURIComponent(body)}`;
     setSubmitted(true);
   };
 
