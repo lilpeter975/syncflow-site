@@ -1,0 +1,22 @@
+# SyncFlow
+
+> SyncFlow là dịch vụ tự động hoá doanh nghiệp bằng AI cho doanh nghiệp nhỏ Việt Nam (TP. Hồ Chí Minh). SyncFlow setup trọn gói các quy trình AI: báo cáo doanh thu, đăng bài mạng xã hội, SEO blog, chatbot chăm sóc khách hàng 24/7 và vận hành nội bộ (Jira, ghi chú họp). Khách hàng không cần biết kỹ thuật.
+
+Liên hệ: hello@syncflow.vn · 08 39 888 188 · https://syncflow.vn/contact/
+
+## Dịch vụ
+- [E-Commerce Automation](https://syncflow.vn/services/ecommerce/): tự động hoá đơn hàng, báo cáo doanh thu, SEO blog, theo dõi từ khoá cho shop Haravan, Shopify, Shopee.
+- [Social Media Automation](https://syncflow.vn/services/social-media/): tự đăng bài Facebook, Instagram, X, Telegram; AI viết caption, lên lịch, báo cáo hiệu quả.
+- [Operations Automation](https://syncflow.vn/services/operations/): tự ghi chú họp, quản lý Jira, báo cáo tiến độ hằng ngày.
+- [AI Assistant 24/7](https://syncflow.vn/services/ai-assistant/): chatbot AI qua Telegram, Messenger, website; tư vấn sản phẩm, chuyển nhân viên khi cần.
+- [Bảng giá](https://syncflow.vn/pricing/): gói Starter, Growth, Enterprise — phí setup 1 lần + phí duy trì hằng tháng.
+
+## Case study
+- [ShopX](https://syncflow.vn/showcases/shopx/): shop wellness TP.HCM tự động hoá SEO và báo cáo doanh thu.
+- [MediaHub](https://syncflow.vn/showcases/mediahub/): kênh media World Cup 2026 tự đăng bài đa kênh, đa ngôn ngữ.
+- [GameStudio](https://syncflow.vn/showcases/gamestudio/): công ty game tự động hoá ghi chú họp, theo dõi Jira, quản lý cấu hình game.
+
+## Bài viết
+- [AI tự động hoá cho doanh nghiệp nhỏ Việt Nam — hướng dẫn từ A-Z 2026](https://syncflow.vn/blog/ai-tu-dong-hoa-cho-doanh-nghiep-nho/)
+- [Chatbot AI cho shop online](https://syncflow.vn/blog/chatbot-ai-cho-shop-online/)
+- [Câu hỏi thường gặp](https://syncflow.vn/faq/)

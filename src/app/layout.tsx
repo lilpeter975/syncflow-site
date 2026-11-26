@@ -31,10 +31,41 @@ export const metadata: Metadata = {
     description:
       "Giúp doanh nghiệp nhỏ Việt Nam tự động hoá quy trình bằng AI. Tiết kiệm 80% thời gian, tăng doanh thu.",
   },
+  alternates: { canonical: "./" },
   robots: {
     index: true,
     follow: true,
   },
+};
+
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://syncflow.vn/#org",
+      name: "SyncFlow",
+      url: "https://syncflow.vn",
+      logo: "https://syncflow.vn/icon-512.png",
+      email: "hello@syncflow.vn",
+      telephone: "+84839888188",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "TP. Hồ Chí Minh",
+        addressCountry: "VN",
+      },
+      description:
+        "Dịch vụ tự động hoá doanh nghiệp bằng AI cho doanh nghiệp nhỏ Việt Nam.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://syncflow.vn/#website",
+      url: "https://syncflow.vn",
+      name: "SyncFlow",
+      inLanguage: "vi",
+      publisher: { "@id": "https://syncflow.vn/#org" },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -56,6 +87,10 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-FK36JV89EV');`,
           }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
       </head>
       <body className="min-h-screen flex flex-col bg-white text-gray-900">

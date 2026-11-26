@@ -19,12 +19,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/showcases/gamestudio",
     "/blog",
     "/blog/ai-tu-dong-hoa-cho-doanh-nghiep-nho",
+    "/blog/chatbot-ai-cho-shop-online",
     "/contact",
     "/faq",
   ];
 
   return pages.map((page) => ({
-    url: `${baseUrl}${page}`,
+    url: `${baseUrl}${page}/`,
     lastModified: new Date(),
     changeFrequency: page === "" ? "weekly" : "monthly",
     priority: page === "" ? 1 : page.split("/").length <= 2 ? 0.8 : 0.6,
