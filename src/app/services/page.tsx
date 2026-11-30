@@ -91,6 +91,78 @@ const services = [
       </svg>
     ),
   },
+  {
+    href: "/services/n8n",
+    title: "Dịch Vụ n8n Việt Nam",
+    subtitle: "Thuê setup n8n trọn gói",
+    description:
+      "Dựng và bảo trì quy trình n8n cho doanh nghiệp: nối Zalo, Telegram, Haravan, Google Sheet. Bạn không cần tự học công cụ.",
+    features: [
+      "Setup n8n trên máy chủ riêng",
+      "Nối Zalo, Telegram, Haravan, Sheet",
+      "Bảo trì và sửa khi quy trình lỗi",
+      "Bàn giao tài liệu vận hành",
+    ],
+    icon: (
+      <svg className="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+      </svg>
+    ),
+  },
+  {
+    href: "/services/chatbot-zalo-oa",
+    title: "Chatbot Zalo OA",
+    subtitle: "Trả lời khách trên Zalo 24/7",
+    description:
+      "Bot trả lời câu hỏi thường gặp, tra đơn, tư vấn sản phẩm từ catalog và chuyển người thật khi cần. Có giá công khai.",
+    features: [
+      "Trả lời FAQ tự động",
+      "Tra cứu đơn hàng",
+      "Tư vấn sản phẩm từ catalog",
+      "Chuyển nhân viên khi khó",
+    ],
+    icon: (
+      <svg className="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+      </svg>
+    ),
+  },
+  {
+    href: "/services/bao-cao-ban-hang-telegram",
+    title: "Báo Cáo Bán Hàng Qua Telegram",
+    subtitle: "Số liệu mỗi sáng, không cần mở admin",
+    description:
+      "Doanh thu, đơn hàng, hàng sắp hết từ Haravan, Shopee gửi thẳng vào Telegram mỗi sáng.",
+    features: [
+      "Doanh thu và số đơn hôm qua",
+      "Cảnh báo hàng sắp hết",
+      "So sánh với ngày trước",
+      "Gửi vào group của team",
+    ],
+    icon: (
+      <svg className="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+      </svg>
+    ),
+  },
+  {
+    href: "/services/tro-ly-ai-telegram",
+    title: "Trợ Lý AI Cá Nhân Trên Telegram",
+    subtitle: "Thư ký AI cho chủ doanh nghiệp",
+    description:
+      "Tóm tắt tin, nhắc việc, bản tin sáng, đọc link giúp bạn, tất cả trong một khung chat Telegram.",
+    features: [
+      "Bản tin buổi sáng",
+      "Nhắc việc và lịch hẹn",
+      "Tóm tắt link, tài liệu",
+      "Hỏi đáp mọi lúc",
+    ],
+    icon: (
+      <svg className="w-12 h-12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+      </svg>
+    ),
+  },
 ];
 
 export default function ServicesPage() {

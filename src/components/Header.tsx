@@ -6,6 +6,7 @@ import { useState } from "react";
 
 const navItems = [
   { label: "Dịch Vụ", href: "/services" },
+  { label: "Tích Hợp", href: "/tich-hop" },
   { label: "Bảng Giá", href: "/pricing" },
   { label: "Showcases", href: "/showcases" },
   { label: "Blog", href: "/blog" },

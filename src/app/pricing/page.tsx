@@ -235,9 +235,14 @@ export default function PricingPage() {
           <p className="text-lg text-gray-600 mb-8">
             Gọi cho chúng tôi. 30 phút tư vấn miễn phí, chúng tôi sẽ giúp bạn chọn gói tốt nhất.
           </p>
-          <CTAButton href="/contact" variant="primary" size="lg">
-            Liên Hệ Tư Vấn
-          </CTAButton>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <CTAButton href="/contact" variant="primary" size="lg">
+              Liên Hệ Tư Vấn
+            </CTAButton>
+            <CTAButton href="/pricing/may-tinh-tiet-kiem" variant="secondary" size="lg">
+              Tính Thử Mức Tiết Kiệm
+            </CTAButton>
+          </div>
         </div>
       </section>
     </>

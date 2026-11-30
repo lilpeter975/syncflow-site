@@ -63,7 +63,7 @@ export default function AIAssistantPage() {
             <CTAButton href="/contact" variant="primary" size="lg">
               Đăng Ký Demo
             </CTAButton>
-            <CTAButton href="/pricing" variant="outline" size="lg">
+            <CTAButton href="/pricing" variant="outline-light" size="lg">
               Xem Bảng Giá
             </CTAButton>
           </div>
