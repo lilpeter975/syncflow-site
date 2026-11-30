@@ -18,6 +18,7 @@ const footerLinks = {
     { label: "Máy Tính Tiết Kiệm", href: "/pricing/may-tinh-tiet-kiem" },
     { label: "Blog", href: "/blog" },
     { label: "FAQ", href: "/faq" },
+    { label: "Về SyncFlow", href: "/about" },
   ],
   "Liên Hệ": [
     { label: "hello@syncflow.vn", href: "mailto:hello@syncflow.vn" },

@@ -114,7 +114,7 @@ export default function PostShell({
         dateModified: date,
         inLanguage: "vi-VN",
         mainEntityOfPage: url,
-        author: { "@id": `${SITE}/#org` },
+        author: { "@id": `${SITE}/#pete` },
         publisher: { "@id": `${SITE}/#org` },
       },
       breadcrumbLd([
@@ -143,6 +143,9 @@ export default function PostShell({
             </span>
             <span className="text-xs text-gray-400">{date}</span>
             <span className="text-xs text-gray-400">{readTime}</span>
+            <Link href="/about" className="text-xs text-gray-400 hover:text-white">
+              Pete Nguyễn
+            </Link>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">
             {title}

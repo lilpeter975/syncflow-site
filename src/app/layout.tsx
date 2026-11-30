@@ -56,6 +56,15 @@ const orgJsonLd = {
       },
       description:
         "Dịch vụ tự động hoá doanh nghiệp bằng AI cho doanh nghiệp nhỏ Việt Nam.",
+      founder: { "@id": "https://syncflow.vn/#pete" },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://syncflow.vn/#pete",
+      name: "Pete Nguyễn",
+      jobTitle: "Owner",
+      url: "https://syncflow.vn/about/",
+      worksFor: { "@id": "https://syncflow.vn/#org" },
     },
     {
       "@type": "WebSite",

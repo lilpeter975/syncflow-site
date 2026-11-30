@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog/tu-dong-hoa-van-phong",
     "/contact",
     "/faq",
+    "/about",
     "/services/n8n",
     "/services/chatbot-zalo-oa",
     "/services/bao-cao-ban-hang-telegram",
