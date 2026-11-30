@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import ServiceHero from "../_components/ServiceHero";
+import FlowDiagram from "@/components/mockups/FlowDiagram";
 
 export const metadata: Metadata = {
   title: "Dịch Vụ n8n Việt Nam — Thuê Setup n8n, Nối Zalo, Telegram, Haravan",
@@ -91,33 +93,23 @@ export default function N8nServicePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <section className="bg-dark-bg py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            tag="Dịch vụ n8n"
-            title="Dịch Vụ n8n Việt Nam: Setup, Kết Nối, Bảo Trì"
-            description="Bạn muốn tự động hoá bằng n8n nhưng không có thời gian dựng và chăm hệ thống? SyncFlow nhận thuê setup n8n trọn gói, nối các công cụ bạn đang dùng và bảo trì để workflow chạy đều mỗi ngày."
-            light
-          />
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <CTAButton href="/contact" variant="primary" size="lg">
-              Nhận Tư Vấn Miễn Phí
-            </CTAButton>
-            <CTAButton href="/pricing" variant="outline-light" size="lg">
-              Xem Bảng Giá
-            </CTAButton>
-          </div>
-        </div>
-      </section>
+      <ServiceHero
+        tag="Dịch vụ n8n"
+        title="Dịch Vụ n8n Việt Nam: Setup, Kết Nối, Bảo Trì"
+        description="Bạn muốn tự động hoá bằng n8n nhưng không có thời gian dựng và chăm hệ thống? SyncFlow nhận thuê setup n8n trọn gói, nối các công cụ bạn đang dùng và bảo trì để workflow chạy đều mỗi ngày."
+        primary={{ href: "/contact", label: "Nhận Tư Vấn Miễn Phí" }}
+        secondary={{ href: "/pricing", label: "Xem Bảng Giá" }}
+        mockup={<FlowDiagram />}
+      />
 
       <section className="py-20 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading tag="Tính năng" title="Bạn Nhận Được Gì Khi Thuê Setup n8n" />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="p-6 rounded-2xl border border-gray-200 hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className="p-7 rounded-2xl border border-gray-200 bg-white shadow-sm hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300"
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-3">
                   {feature.title}
@@ -134,10 +126,10 @@ export default function N8nServicePage() {
       <section className="py-20 sm:py-28 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading tag="Triển khai" title="Quy Trình Triển Khai" />
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {steps.map((step, i) => (
-              <div key={step.title} className="p-6 rounded-2xl bg-white border border-gray-200 text-center">
-                <span className="text-primary font-bold text-sm">Bước {i + 1}</span>
+              <div key={step.title} className="p-7 rounded-2xl bg-white border border-gray-200 shadow-sm text-center">
+                <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-primary font-bold text-xs">Bước {i + 1}</span>
                 <h3 className="font-bold text-gray-900 text-lg mt-1 mb-2">{step.title}</h3>
                 <p className="text-gray-500 text-sm">{step.description}</p>
               </div>
@@ -151,7 +143,7 @@ export default function N8nServicePage() {
           <SectionHeading tag="Câu hỏi thường gặp" title="Giải Đáp Nhanh Trước Khi Bạn Quyết Định" />
           <div className="mt-12 space-y-6">
             {faqs.map((faq) => (
-              <div key={faq.question} className="p-6 rounded-2xl border border-gray-200">
+              <div key={faq.question} className="p-6 rounded-2xl border border-gray-200 bg-gray-50/70 hover:border-primary/30 transition-colors">
                 <h3 className="font-bold text-gray-900 mb-2">{faq.question}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{faq.answer}</p>
               </div>
@@ -165,12 +157,12 @@ export default function N8nServicePage() {
         </div>
       </section>
 
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 sm:py-24 bg-dark-bg">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl font-bold text-white mb-4">
             Giao việc lặp lại cho n8n, để đội ngũ tập trung vào khách hàng
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-400 mb-8">
             Kể cho chúng tôi việc bạn đang làm tay mỗi ngày, chúng tôi sẽ đề xuất workflow phù hợp.
           </p>
           <CTAButton href="/contact" variant="primary" size="lg">

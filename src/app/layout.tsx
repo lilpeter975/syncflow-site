@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | SyncFlow",
   },
   description:
-    "SyncFlow giúp doanh nghiệp nhỏ Việt Nam tự động hoá quy trình bằng AI. Tiết kiệm 80% thời gian vận hành, tăng doanh thu, giảm chi phí nhân sự.",
+    "SyncFlow giúp doanh nghiệp nhỏ Việt Nam tự động hoá quy trình bằng AI. Chatbot Zalo, báo cáo bán hàng qua Telegram, n8n, setup trong 1–2 tuần.",
   metadataBase: new URL("https://syncflow.vn"),
   openGraph: {
     type: "website",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "SyncFlow",
     title: "SyncFlow — Tự Động Hoá Doanh Nghiệp Bằng AI",
     description:
-      "Giúp doanh nghiệp nhỏ Việt Nam tự động hoá quy trình bằng AI. Tiết kiệm 80% thời gian, tăng doanh thu.",
+      "Giúp doanh nghiệp nhỏ Việt Nam tự động hoá quy trình bằng AI. Chatbot Zalo, báo cáo Telegram, n8n.",
   },
   alternates: { canonical: "./" },
   robots: {

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import ServiceHero from "../_components/ServiceHero";
+import PostScheduler from "@/components/mockups/PostScheduler";
 
 export const metadata: Metadata = {
   title: "Social Media Automation — Auto-Post Đa Kênh",
@@ -51,24 +53,14 @@ const platforms = [
 export default function SocialMediaPage() {
   return (
     <>
-      <section className="bg-dark-bg py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            tag="Social Media Automation"
-            title="Auto-Post Đa Kênh Bằng AI"
-            description="Một nội dung, tự động xuất bản trên tất cả kênh social media. AI tạo caption, chọn hashtag, lên lịch — bạn chỉ cần duyệt và đăng."
-            light
-          />
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <CTAButton href="/contact" variant="primary" size="lg">
-              Đăng Ký Demo
-            </CTAButton>
-            <CTAButton href="/showcases/mediahub" variant="outline-light" size="lg">
-              Xem Case Study
-            </CTAButton>
-          </div>
-        </div>
-      </section>
+      <ServiceHero
+        tag="Social Media Automation"
+        title="Auto-Post Đa Kênh Bằng AI"
+        description="Một nội dung, tự động xuất bản trên tất cả kênh social media. AI tạo caption, chọn hashtag, lên lịch — bạn chỉ cần duyệt và đăng."
+        primary={{ href: "/contact", label: "Đăng Ký Demo" }}
+        secondary={{ href: "/showcases/mediahub", label: "Xem Case Study" }}
+        mockup={<PostScheduler />}
+      />
 
       <section className="py-20 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -76,11 +68,11 @@ export default function SocialMediaPage() {
             tag="Tính năng"
             title="Tự Động Hoá Content Marketing Toàn Diện"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="p-6 rounded-2xl border border-gray-200 hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className="p-7 rounded-2xl border border-gray-200 bg-white shadow-sm hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300"
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-3">
                   {feature.title}
@@ -100,9 +92,9 @@ export default function SocialMediaPage() {
             tag="Nền tảng hỗ trợ"
             title="Hỗ Trợ Tất Cả Kênh Social Phổ Biến"
           />
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {platforms.map((platform) => (
-              <div key={platform.name} className="p-6 rounded-2xl bg-white border border-gray-200 text-center">
+              <div key={platform.name} className="p-7 rounded-2xl bg-white border border-gray-200 shadow-sm text-center">
                 <h3 className="font-bold text-gray-900 text-lg mb-2">{platform.name}</h3>
                 <p className="text-gray-500 text-sm">{platform.description}</p>
               </div>
@@ -111,12 +103,12 @@ export default function SocialMediaPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20 sm:py-24 bg-dark-bg">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl font-bold text-white mb-4">
             Ngừng mất thời gian copy-paste giữa các kênh
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-400 mb-8">
             Để AI làm phần nhàm chán. Bạn tập trung vào ý tưởng và chiến lược nội dung.
           </p>
           <CTAButton href="/contact" variant="primary" size="lg">

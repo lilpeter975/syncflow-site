@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import ServiceHero from "../_components/ServiceHero";
+import TelegramReport from "@/components/mockups/TelegramReport";
 
 export const metadata: Metadata = {
   title: "E-Commerce Automation — Tự Động Hoá Thương Mại Điện Tử",
@@ -51,24 +53,14 @@ const workflow = [
 export default function EcommercePage() {
   return (
     <>
-      <section className="bg-dark-bg py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            tag="E-Commerce Automation"
-            title="Tự Động Hoá Thương Mại Điện Tử"
-            description="Đơn hàng, báo cáo, SEO, tồn kho — tất cả chạy tự động. Bạn chỉ cần tập trung vào chiến lược kinh doanh và chăm sóc khách hàng."
-            light
-          />
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <CTAButton href="/contact" variant="primary" size="lg">
-              Đăng Ký Demo
-            </CTAButton>
-            <CTAButton href="/showcases/shopx" variant="outline-light" size="lg">
-              Xem Case Study
-            </CTAButton>
-          </div>
-        </div>
-      </section>
+      <ServiceHero
+        tag="E-Commerce Automation"
+        title="Tự Động Hoá Thương Mại Điện Tử"
+        description="Đơn hàng, báo cáo, SEO, tồn kho — tất cả chạy tự động. Bạn chỉ cần tập trung vào chiến lược kinh doanh và chăm sóc khách hàng."
+        primary={{ href: "/contact", label: "Đăng Ký Demo" }}
+        secondary={{ href: "/showcases/shopx", label: "Xem Case Study" }}
+        mockup={<TelegramReport />}
+      />
 
       <section className="py-20 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -76,11 +68,11 @@ export default function EcommercePage() {
             tag="Tính năng"
             title="Mọi Thứ Bạn Cần Cho Shop Online"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="p-6 rounded-2xl border border-gray-200 hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className="p-7 rounded-2xl border border-gray-200 bg-white shadow-sm hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300"
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-3">
                   {feature.title}
@@ -100,7 +92,7 @@ export default function EcommercePage() {
             tag="Quy trình"
             title="Bắt Đầu Trong 4 Bước Đơn Giản"
           />
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {workflow.map((step) => (
               <div key={step.step} className="text-center">
                 <div className="w-12 h-12 rounded-full bg-primary text-white text-lg font-bold flex items-center justify-center mx-auto mb-4">
@@ -114,12 +106,12 @@ export default function EcommercePage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20 sm:py-24 bg-dark-bg">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl font-bold text-white mb-4">
             Sẵn sàng tự động hoá shop của bạn?
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-400 mb-8">
             Bắt đầu với buổi tư vấn miễn phí 30 phút. Chúng tôi sẽ phân tích shop của bạn và đề xuất giải pháp cụ thể.
           </p>
           <CTAButton href="/contact" variant="primary" size="lg">

@@ -10,6 +10,51 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "n8n-la-gi",
+    title: "n8n Là Gì? AI Agent n8n, Thuê Hay Tự Làm Và 15 Quy Trình Mẫu",
+    excerpt:
+      "n8n nối Zalo, Telegram, Haravan và AI thành quy trình tự chạy. AI agent n8n là gì, nên thuê hay tự làm, và 15 quy trình doanh nghiệp Việt hay dùng.",
+    date: "2026-11-30",
+    readTime: "9 phút đọc",
+    category: "Công Cụ",
+  },
+  {
+    slug: "chi-phi-thue-tu-dong-hoa-ai",
+    title: "Chi Phí Thuê Tự Động Hoá AI Và Chatbot Zalo: Giá Thực Tế 2026",
+    excerpt:
+      "Chatbot Zalo OA từ 6 triệu setup, từ 1,5 triệu/tháng. Bảng giá theo gói, khoản phí hay bị bỏ sót và 8 câu hỏi nên hỏi trước khi thuê.",
+    date: "2026-11-30",
+    readTime: "8 phút đọc",
+    category: "Bảng Giá",
+  },
+  {
+    slug: "tro-ly-ai-tren-telegram",
+    title: "Trợ Lý AI Trên Telegram Cho Chủ Doanh Nghiệp Và Shop Haravan",
+    excerpt:
+      "Bản tin sáng, nhắc việc, tóm tắt link ngay trong Telegram cho chủ doanh nghiệp, cùng chatbot Zalo trả lời khách cho shop Haravan.",
+    date: "2026-11-30",
+    readTime: "8 phút đọc",
+    category: "Trợ Lý AI",
+  },
+  {
+    slug: "bao-cao-ban-hang-tu-dong",
+    title: "Báo Cáo Bán Hàng Tự Động Qua Telegram Cho Shop Haravan, Shopee",
+    excerpt:
+      "Mỗi sáng nhận doanh thu, số đơn, đơn huỷ và hàng sắp hết từ Haravan và Shopee trong Telegram, không cần mở từng trang admin.",
+    date: "2026-11-30",
+    readTime: "8 phút đọc",
+    category: "Báo Cáo",
+  },
+  {
+    slug: "tu-dong-hoa-van-phong",
+    title: "Tự Động Hoá Văn Phòng: Báo Cáo Jira, Ghi Chú Họp, Đăng Bài FB",
+    excerpt:
+      "Báo cáo tiến độ Jira mỗi sáng, ghi chú họp có người phụ trách và hạn chót, đăng bài Facebook theo lịch. Làm được gì và đổi được gì cho đội.",
+    date: "2026-11-30",
+    readTime: "8 phút đọc",
+    category: "Vận Hành",
+  },
+  {
     slug: "ai-tu-dong-hoa-cho-doanh-nghiep-nho",
     title: "AI Tự Động Hoá Cho Doanh Nghiệp Nhỏ Việt Nam — Hướng Dẫn Từ A-Z 2026",
     excerpt:
@@ -26,24 +71,6 @@ const posts = [
     date: "2026-06-08",
     readTime: "8 phút đọc",
     category: "Chatbot AI",
-  },
-  {
-    slug: "ai-tu-dong-hoa-cho-doanh-nghiep-nho",
-    title: "5 Quy Trình Đầu Tiên Nên Tự Động Hoá Trong Doanh Nghiệp Nhỏ",
-    excerpt:
-      "Không cần tự động hoá tất cả cùng một lúc. Bắt đầu từ 5 quy trình này để thấy kết quả nhanh nhất với chi phí thấp nhất.",
-    date: "2026-05-20",
-    readTime: "8 phút đọc",
-    category: "Chiến Lược",
-  },
-  {
-    slug: "ai-tu-dong-hoa-cho-doanh-nghiep-nho",
-    title: "So Sánh n8n vs Zapier vs Make: Công Cụ Automation Nào Phù Hợp?",
-    excerpt:
-      "Phân tích chi tiết 3 nền tảng automation phổ biến nhất. Ưu nhược điểm, chi phí và trường hợp sử dụng tốt nhất cho doanh nghiệp Việt.",
-    date: "2026-05-10",
-    readTime: "10 phút đọc",
-    category: "Công Cụ",
   },
 ];
 

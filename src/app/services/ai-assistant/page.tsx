@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import ServiceHero from "../_components/ServiceHero";
+import TelegramAssistant from "@/components/mockups/TelegramAssistant";
 
 export const metadata: Metadata = {
   title: "AI Assistant 24/7 — Trợ Lý AI Qua Chat",
@@ -51,24 +53,14 @@ const channels = [
 export default function AIAssistantPage() {
   return (
     <>
-      <section className="bg-dark-bg py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            tag="AI Assistant"
-            title="Trợ Lý AI 24/7 Cho Doanh Nghiệp"
-            description="Chatbot thông minh trả lời khách hàng bất kỳ lúc nào. Hiểu ngữ cảnh, nhớ lịch sử, tư vấn sản phẩm — như một nhân viên giỏi nhất của bạn, nhưng không bao giờ nghỉ."
-            light
-          />
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <CTAButton href="/contact" variant="primary" size="lg">
-              Đăng Ký Demo
-            </CTAButton>
-            <CTAButton href="/pricing" variant="outline-light" size="lg">
-              Xem Bảng Giá
-            </CTAButton>
-          </div>
-        </div>
-      </section>
+      <ServiceHero
+        tag="AI Assistant"
+        title="Trợ Lý AI 24/7 Cho Doanh Nghiệp"
+        description="Chatbot thông minh trả lời khách hàng bất kỳ lúc nào. Hiểu ngữ cảnh, nhớ lịch sử, tư vấn sản phẩm — như một nhân viên giỏi nhất của bạn, nhưng không bao giờ nghỉ."
+        primary={{ href: "/contact", label: "Đăng Ký Demo" }}
+        secondary={{ href: "/pricing", label: "Xem Bảng Giá" }}
+        mockup={<TelegramAssistant />}
+      />
 
       <section className="py-20 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -76,11 +68,11 @@ export default function AIAssistantPage() {
             tag="Tính năng"
             title="Chatbot AI Không Chỉ Trả Lời — Mà Còn Hiểu"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="p-6 rounded-2xl border border-gray-200 hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className="p-7 rounded-2xl border border-gray-200 bg-white shadow-sm hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300"
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-3">
                   {feature.title}
@@ -100,9 +92,9 @@ export default function AIAssistantPage() {
             tag="Kênh hỗ trợ"
             title="Tiếp Cận Khách Hàng Ở Mọi Nền Tảng"
           />
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {channels.map((channel) => (
-              <div key={channel.name} className="p-6 rounded-2xl bg-white border border-gray-200 text-center">
+              <div key={channel.name} className="p-7 rounded-2xl bg-white border border-gray-200 shadow-sm text-center">
                 <h3 className="font-bold text-gray-900 text-lg mb-2">{channel.name}</h3>
                 <p className="text-gray-500 text-sm">{channel.description}</p>
               </div>
@@ -111,12 +103,12 @@ export default function AIAssistantPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20 sm:py-24 bg-dark-bg">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl font-bold text-white mb-4">
             Khách hàng của bạn xứng đáng được trả lời ngay lập tức
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-400 mb-8">
             Cài đặt AI Assistant trong 1 tuần. Demo miễn phí, không ràng buộc.
           </p>
           <CTAButton href="/contact" variant="primary" size="lg">

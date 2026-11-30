@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import ServiceHero from "../_components/ServiceHero";
+import OpsBoard from "@/components/mockups/OpsBoard";
 
 export const metadata: Metadata = {
   title: "Operations Automation — Tự Động Hoá Vận Hành",
   description:
-    "Tự động ghi chú meeting, quản lý Jira task, báo cáo tiến độ hàng ngày. Giúp team vận hành hiệu quả hơn 3 giờ mỗi ngày.",
+    "Tự động ghi chú meeting, quản lý Jira task, báo cáo tiến độ hàng ngày.",
 };
 
 const features = [
@@ -44,24 +46,14 @@ const features = [
 export default function OperationsPage() {
   return (
     <>
-      <section className="bg-dark-bg py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading
-            tag="Operations Automation"
-            title="Tự Động Hoá Vận Hành Nội Bộ"
-            description="Meeting notes, Jira, báo cáo tiến độ — tất cả chạy tự động. Team của bạn làm việc hiệu quả hơn 3 giờ mỗi ngày."
-            light
-          />
-          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-            <CTAButton href="/contact" variant="primary" size="lg">
-              Đăng Ký Demo
-            </CTAButton>
-            <CTAButton href="/showcases/gamestudio" variant="outline-light" size="lg">
-              Xem Case Study
-            </CTAButton>
-          </div>
-        </div>
-      </section>
+      <ServiceHero
+        tag="Operations Automation"
+        title="Tự Động Hoá Vận Hành Nội Bộ"
+        description="Meeting notes, Jira, báo cáo tiến độ — tất cả chạy tự động."
+        primary={{ href: "/contact", label: "Đăng Ký Demo" }}
+        secondary={{ href: "/showcases/gamestudio", label: "Xem Case Study" }}
+        mockup={<OpsBoard />}
+      />
 
       <section className="py-20 sm:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -69,11 +61,11 @@ export default function OperationsPage() {
             tag="Tính năng"
             title="Tối Ưu Hoá Mọi Quy Trình Vận Hành"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {features.map((feature) => (
               <div
                 key={feature.title}
-                className="p-6 rounded-2xl border border-gray-200 hover:border-primary/30 hover:shadow-lg transition-all duration-300"
+                className="p-7 rounded-2xl border border-gray-200 bg-white shadow-sm hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/10 transition-all duration-300"
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-3">
                   {feature.title}
@@ -93,7 +85,7 @@ export default function OperationsPage() {
             tag="So sánh"
             title="Trước Và Sau Khi Sử Dụng SyncFlow"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="p-8 rounded-2xl bg-red-50 border border-red-200">
               <h3 className="font-bold text-red-700 mb-4">Trước SyncFlow</h3>
               <ul className="space-y-3 text-red-600 text-sm">
@@ -118,12 +110,12 @@ export default function OperationsPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-20 sm:py-24 bg-dark-bg">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl font-bold text-white mb-4">
             Team của bạn xứng đáng làm việc hiệu quả hơn
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-gray-400 mb-8">
             Bắt đầu tự động hoá vận hành. 30 phút tư vấn miễn phí, không ràng buộc.
           </p>
           <CTAButton href="/contact" variant="primary" size="lg">

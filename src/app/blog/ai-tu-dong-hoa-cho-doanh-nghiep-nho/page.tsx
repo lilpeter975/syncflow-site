@@ -65,8 +65,8 @@ export default function BlogPost() {
           <div className="bg-primary/5 border border-primary/20 rounded-xl p-6 my-8">
             <h3 className="font-bold text-gray-900 mb-3">Số liệu thực tế:</h3>
             <ul className="space-y-2 text-gray-600">
-              <li>Trung bình 1 shop online mất 2-3 giờ/ngày cho báo cáo và nhập liệu</li>
-              <li>80% thời gian làm social media là copy-paste giữa các kênh</li>
+              <li>Nhiều shop online mất hàng giờ mỗi ngày cho báo cáo và nhập liệu</li>
+              <li>Phần lớn thời gian làm social media là copy-paste giữa các kênh</li>
               <li>60% câu hỏi khách hàng là những câu lặp đi lặp lại</li>
               <li>Chi phí 1 nhân viên marketing: 10-15 triệu/tháng + bảo hiểm + training</li>
             </ul>
@@ -104,7 +104,7 @@ export default function BlogPost() {
             3.4. Chăm Sóc Khách Hàng
           </h3>
           <p className="text-gray-600 leading-relaxed">
-            Chatbot AI trả lời 80% câu hỏi thường gặp của khách hàng: giá cả, vận chuyển,
+            Chatbot AI trả lời phần lớn câu hỏi thường gặp của khách hàng: giá cả, vận chuyển,
             chính sách đổi trả. Khách hàng được hỗ trợ 24/7, bạn tiết kiệm nhân sự CSKH.
           </p>
 
