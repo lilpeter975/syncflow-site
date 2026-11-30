@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import ZaloChat from "@/components/mockups/ZaloChat";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Chatbot Zalo OA Cho Shop — Trả Lời Khách, Tra Đơn, Tư Vấn Sản Phẩm",
@@ -87,6 +88,7 @@ const faqJsonLd = {
 export default function ChatbotZaloOAPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/chatbot-zalo-oa"]]), serviceLd("/services/chatbot-zalo-oa", String(metadata.title), String(metadata.description)))} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

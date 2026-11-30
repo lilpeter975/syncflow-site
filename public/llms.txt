@@ -5,18 +5,51 @@
 Liên hệ: hello@syncflow.vn · 08 39 888 188 · https://syncflow.vn/contact/
 
 ## Dịch vụ
-- [E-Commerce Automation](https://syncflow.vn/services/ecommerce/): tự động hoá đơn hàng, báo cáo doanh thu, SEO blog, theo dõi từ khoá cho shop Haravan, Shopify, Shopee.
-- [Social Media Automation](https://syncflow.vn/services/social-media/): tự đăng bài Facebook, Instagram, X, Telegram; AI viết caption, lên lịch, báo cáo hiệu quả.
-- [Operations Automation](https://syncflow.vn/services/operations/): tự ghi chú họp, quản lý Jira, báo cáo tiến độ hằng ngày.
-- [AI Assistant 24/7](https://syncflow.vn/services/ai-assistant/): chatbot AI qua Telegram, Messenger, website; tư vấn sản phẩm, chuyển nhân viên khi cần.
-- [Bảng giá](https://syncflow.vn/pricing/): gói Starter, Growth, Enterprise — phí setup 1 lần + phí duy trì hằng tháng.
+- [Dịch Vụ Tự Động Hoá](https://syncflow.vn/services/): 4 giải pháp tự động hoá bằng AI: E-commerce, Social Media, Operations, AI Assistant. Phù hợp cho doanh nghiệp nhỏ Việt Nam.
+- [E-Commerce Automation — Tự Động Hoá Thương Mại Điện Tử](https://syncflow.vn/services/ecommerce/): Tự động hoá quản lý đơn hàng, báo cáo doanh thu, SEO blog và theo dõi từ khoá cho shop online. Phù hợp Haravan, Shopify, Shopee.
+- [Social Media Automation — Auto-Post Đa Kênh](https://syncflow.vn/services/social-media/): Tự động đăng bài Facebook, Instagram, X, Telegram. AI tạo caption, lên lịch đăng bài, theo dõi hiệu quả tự động.
+- [Operations Automation — Tự Động Hoá Vận Hành](https://syncflow.vn/services/operations/): Tự động ghi chú meeting, quản lý Jira task, báo cáo tiến độ hàng ngày.
+- [AI Assistant 24/7 — Trợ Lý AI Qua Chat](https://syncflow.vn/services/ai-assistant/): Chatbot AI thông minh qua Telegram, Messenger, website. Trả lời khách hàng 24/7, tư vấn sản phẩm, chuyển tiếp nhân viên khi cần.
+- [Dịch Vụ n8n Việt Nam — Thuê Setup n8n, Nối Zalo, Telegram, Haravan](https://syncflow.vn/services/n8n/): Dịch vụ n8n cho doanh nghiệp Việt: thuê setup n8n, kết nối Zalo, Telegram, Haravan, Google Sheet và bảo trì workflow ổn định lâu dài.
+- [Chatbot Zalo OA Cho Shop — Trả Lời Khách, Tra Đơn, Tư Vấn Sản Phẩm](https://syncflow.vn/services/chatbot-zalo-oa/): Chatbot Zalo OA cho shop online: trả lời câu hỏi thường gặp, tra cứu đơn hàng, tư vấn sản phẩm từ catalog và chuyển cho người thật khi cần.
+- [Báo Cáo Bán Hàng Tự Động Qua Telegram — Haravan, Shopee](https://syncflow.vn/services/bao-cao-ban-hang-telegram/): Báo cáo bán hàng tự động gửi qua Telegram mỗi sáng từ Haravan và Shopee: doanh thu, số đơn, hàng sắp hết. Không cần mở admin từng sàn.
+- [Trợ Lý AI Cá Nhân Trên Telegram Cho Chủ Doanh Nghiệp](https://syncflow.vn/services/tro-ly-ai-telegram/): Trợ lý AI cá nhân trên Telegram cho chủ doanh nghiệp: tóm tắt tin tức, nhắc việc, bản tin sáng, đọc và tóm tắt link giúp bạn.
+
+## Bảng giá
+- [Bảng Giá Dịch Vụ — Setup + Duy Trì Hàng Tháng](https://syncflow.vn/pricing/): 3 gói dịch vụ tự động hoá: Starter, Growth, Enterprise. Phí setup 1 lần + phí duy trì hàng tháng. Phù hợp mọi quy mô doanh nghiệp.
+- [Máy Tính Tiết Kiệm — Ước Tính Thời Gian Và Chi Phí](https://syncflow.vn/pricing/may-tinh-tiet-kiem/): Nhập số đơn, bài đăng, tin nhắn mỗi ngày và mức lương để ước tính số giờ và chi phí có thể tiết kiệm nhờ tự động hoá, kèm gợi ý gói phù hợp.
+
+## Tích hợp
+- [Tích Hợp — Zalo, Telegram, Haravan, Shopee, Jira](https://syncflow.vn/tich-hop/): SyncFlow kết nối AI với Zalo OA, Telegram, Haravan, Shopee và Jira để tự động hoá bán hàng, chăm sóc khách và quản lý công việc.
+- [Tích Hợp Zalo OA — Chatbot Và Chăm Sóc Khách Tự Động](https://syncflow.vn/tich-hop/zalo/): Kết nối Zalo Official Account với AI: trả lời khách, chốt đơn, nhắc lịch và chuyển tiếp nhân viên ngay trên kênh khách Việt quen dùng nhất.
+- [Tích Hợp Telegram — Báo Cáo Bán Hàng Và Trợ Lý AI](https://syncflow.vn/tich-hop/telegram/): Nhận báo cáo doanh thu, cảnh báo và trợ lý AI ngay trong Telegram. Chủ doanh nghiệp nắm số liệu mà không cần mở nhiều phần mềm.
+- [Tích Hợp Haravan — Tự Động Hoá Vận Hành Cửa Hàng Online](https://syncflow.vn/tich-hop/haravan/): Kết nối Haravan với báo cáo, chatbot và quy trình xử lý đơn để giảm việc nhập tay cho cửa hàng thương mại điện tử.
+- [Tích Hợp Shopee — Quản Lý Đơn Và Chăm Sóc Khách Hiệu Quả](https://syncflow.vn/tich-hop/shopee/): Tự động hoá việc xử lý đơn, theo dõi doanh thu và trả lời khách trên Shopee để người bán tập trung vào sản phẩm.
+- [Tích Hợp Jira — Tự Động Hoá Quản Lý Công Việc Nội Bộ](https://syncflow.vn/tich-hop/jira/): Biến nội dung cuộc họp thành task trên Jira, theo dõi tiến độ và báo cáo tự động cho đội vận hành.
 
 ## Case study
-- [ShopX](https://syncflow.vn/showcases/shopx/): shop wellness TP.HCM tự động hoá SEO và báo cáo doanh thu.
-- [MediaHub](https://syncflow.vn/showcases/mediahub/): kênh media World Cup 2026 tự đăng bài đa kênh, đa ngôn ngữ.
-- [GameStudio](https://syncflow.vn/showcases/gamestudio/): công ty game tự động hoá ghi chú họp, theo dõi Jira, quản lý cấu hình game.
+- [Showcases — Khách Hàng Thành Công](https://syncflow.vn/showcases/): Những doanh nghiệp thực tế đã sử dụng SyncFlow để tự động hoá và tăng trưởng. E-commerce, media, gaming operations.
+- [ShopX — E-Commerce Automation Case Study](https://syncflow.vn/showcases/shopx/): Shop wellness TPHCM tự động hoá SEO và báo cáo doanh thu. 500+ keywords tracked, 19 SEO blogs, weekly auto-reports.
+- [MediaHub — Social Media Automation Case Study](https://syncflow.vn/showcases/mediahub/): Kênh media World Cup 2026 tự động đăng bài đa kênh, đa ngôn ngữ. Auto-post Telegram, Facebook, X bằng n8n workflow.
+- [GameStudio — Operations Automation Case Study](https://syncflow.vn/showcases/gamestudio/): Công ty gaming tự động hoá vận hành: meeting notes, Jira monitoring, game config management.
+- [Trợ Lý AI Trên Telegram Cho Chủ Doanh Nghiệp — Case Study](https://syncflow.vn/showcases/tro-ly-ai-telegram/): Chủ doanh nghiệp dùng trợ lý AI ngay trong Telegram để nhắc việc, tóm tắt nội dung và đọc link thay mình.
+- [Báo Cáo Vận Hành 9h Sáng Cho Công Ty Game — Case Study](https://syncflow.vn/showcases/bao-cao-9h-cong-ty-game/): Công ty game nhận báo cáo vận hành tự động lúc 9h mỗi sáng trong group Telegram: doanh thu theo game, theo đối tác và cảnh báo bất thường.
+- [Bản Tin Tài Chính 8h Sáng Tự Động — Case Study](https://syncflow.vn/showcases/ban-tin-tai-chinh-8h/): Bản tin thị trường và tin tức tự động gửi lúc 8h mỗi sáng vào Telegram, đọc nhanh trước khi bắt đầu ngày làm việc.
+- [LinkedIn Tự Đăng Từ Google Sheet — Case Study](https://syncflow.vn/showcases/linkedin-tu-dang-tu-sheet/): Bài LinkedIn soạn sẵn trong Google Sheet, duyệt xong là tự động đăng lên trang cá nhân.
+- [Tự Quay Clip Quảng Cáo Game — Case Study](https://syncflow.vn/showcases/tu-quay-clip-quang-cao-game/): Tự động quay clip gameplay để làm quảng cáo, không cần người ngồi quay màn hình.
+- [Nghiên Cứu Thị Trường Tự Động Vào Google Sheet — Case Study](https://syncflow.vn/showcases/nghien-cuu-thi-truong-tu-dong/): Tự gom dữ liệu thị trường như danh sách game, sản phẩm của đối thủ vào Google Sheet để so sánh và phân tích.
+- [Zalo Hẹn Giờ Tự Đăng 9h Sáng Cho Shop — Case Study](https://syncflow.vn/showcases/zalo-hen-gio-cho-shop/): Shop hẹn giờ sẵn các bài Zalo, mỗi sáng 9h bài tự động được đăng.
 
 ## Bài viết
-- [AI tự động hoá cho doanh nghiệp nhỏ Việt Nam — hướng dẫn từ A-Z 2026](https://syncflow.vn/blog/ai-tu-dong-hoa-cho-doanh-nghiep-nho/)
-- [Chatbot AI cho shop online](https://syncflow.vn/blog/chatbot-ai-cho-shop-online/)
-- [Câu hỏi thường gặp](https://syncflow.vn/faq/)
+- [Blog — Kiến Thức AI Automation](https://syncflow.vn/blog/): Bài viết về AI automation, tự động hoá doanh nghiệp, SEO, social media marketing cho doanh nghiệp nhỏ Việt Nam.
+- [AI Tự Động Hoá Cho Doanh Nghiệp Nhỏ Việt Nam — Hướng Dẫn Từ A-Z 2026](https://syncflow.vn/blog/ai-tu-dong-hoa-cho-doanh-nghiep-nho/): Hướng dẫn đầy đủ về cách áp dụng AI tự động hoá cho doanh nghiệp nhỏ. Từ khái niệm cơ bản đến triển khai thực tế, chi phí tham khảo 2026.
+- [Chatbot AI Cho Shop Online — Tại Sao Khách Hàng Đi Mất Khi Bạn Không Trả Lời?](https://syncflow.vn/blog/chatbot-ai-cho-shop-online/): 85% khách hàng không quay lại nếu tin nhắn không được trả lời trong 5 phút. Tìm hiểu cách chatbot AI giúp shop online giữ chân khách, tăng doanh thu 20% chỉ nhờ phản hồi nhanh hơn.
+- [n8n Là Gì? AI Agent n8n, Thuê Hay Tự Làm Và 15 Quy Trình Mẫu](https://syncflow.vn/blog/n8n-la-gi/): n8n là công cụ nối ứng dụng và AI thành quy trình tự chạy. Tìm hiểu AI agent n8n, nên thuê hay tự làm, cùng 15 quy trình mẫu cho doanh nghiệp Việt.
+- [Chi Phí Thuê Tự Động Hoá AI Và Chatbot Zalo: Giá Thực Tế 2026](https://syncflow.vn/blog/chi-phi-thue-tu-dong-hoa-ai/): Thuê chatbot Zalo OA từ 6 triệu setup, từ 1,5 triệu/tháng. Bảng giá tự động hoá AI theo gói, khoản phí hay bị bỏ sót và 8 câu hỏi cần hỏi trước khi thuê.
+- [Trợ Lý AI Trên Telegram Cho Chủ Doanh Nghiệp Và Shop Haravan](https://syncflow.vn/blog/tro-ly-ai-tren-telegram/): Trợ lý AI trên Telegram gửi bản tin sáng, nhắc việc, tóm tắt link cho chủ doanh nghiệp; chatbot Zalo trả lời khách cho shop Haravan. Làm được gì và dùng thế nào.
+- [Báo Cáo Bán Hàng Tự Động Qua Telegram Cho Shop Haravan, Shopee](https://syncflow.vn/blog/bao-cao-ban-hang-tu-dong/): Mỗi sáng nhận doanh thu, số đơn, đơn huỷ và hàng sắp hết từ Haravan và Shopee ngay trong Telegram. Cách quản lý đơn hàng tự động mà không mở từng trang admin.
+- [Tự Động Hoá Văn Phòng: Báo Cáo Jira, Ghi Chú Họp, Đăng Bài FB](https://syncflow.vn/blog/tu-dong-hoa-van-phong/): Tự động hoá văn phòng bằng AI: báo cáo tiến độ Jira mỗi sáng, ghi chú cuộc họp có người phụ trách và hạn chót, đăng bài Facebook theo lịch. Làm được gì, kết quả ra sao.
+
+## Khác
+- [FAQ — Câu Hỏi Thường Gặp](https://syncflow.vn/faq/): Trả lời các câu hỏi thường gặp về dịch vụ AI automation của SyncFlow: giá cả, thời gian setup, bảo mật, tích hợp.
+- [Liên Hệ — Đăng Ký Demo Miễn Phí](https://syncflow.vn/contact/): Liên hệ SyncFlow để đăng ký tư vấn và demo miễn phí. Phản hồi trong 24 giờ làm việc.

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import CaseLayout from "@/components/showcase/CaseLayout";
 import { getCase } from "@/components/showcase/cases";
+import { JsonLd, graph, breadcrumbLd, articleLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "ShopX — E-Commerce Automation Case Study",
@@ -9,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <CaseLayout data={getCase("shopx")} />;
+  return (
+    <>
+      <JsonLd data={graph(breadcrumbLd([["Case study", "/showcases"], [String(metadata.title), "/showcases/shopx"]]), articleLd("/showcases/shopx", String(metadata.title), String(metadata.description)))} />
+      <CaseLayout data={getCase("shopx")} />
+    </>
+  );
 }

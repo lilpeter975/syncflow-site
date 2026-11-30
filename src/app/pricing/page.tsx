@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Bảng Giá Dịch Vụ — Setup + Duy Trì Hàng Tháng",
@@ -108,9 +109,33 @@ const faqs = [
   },
 ];
 
+const toVnd = (range: string) => range.split("-").map((n) => Number(n) * 1_000_000);
+
+const tierServices = tiers.map((tier) => {
+  const service = serviceLd("/pricing", `SyncFlow ${tier.name}`, tier.description);
+  if (!tier.setupPrice || !tier.monthlyPrice) return service;
+  const offer = (name: string, range: string, extra = {}) => {
+    const [minPrice, maxPrice] = toVnd(range);
+    return {
+      "@type": "Offer",
+      name,
+      priceCurrency: "VND",
+      priceSpecification: { "@type": "PriceSpecification", priceCurrency: "VND", minPrice, maxPrice, ...extra },
+    };
+  };
+  return {
+    ...service,
+    offers: [
+      offer("Phí setup (1 lần)", tier.setupPrice),
+      offer("Duy trì hàng tháng", tier.monthlyPrice, { unitText: "MONTH" }),
+    ],
+  };
+});
+
 export default function PricingPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Bảng giá", "/pricing"]]), ...tierServices)} />
       <section className="bg-dark-bg py-20 sm:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading

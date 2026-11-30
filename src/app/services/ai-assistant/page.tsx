@@ -3,6 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import TelegramAssistant from "@/components/mockups/TelegramAssistant";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "AI Assistant 24/7 — Trợ Lý AI Qua Chat",
@@ -53,6 +54,7 @@ const channels = [
 export default function AIAssistantPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/ai-assistant"]]), serviceLd("/services/ai-assistant", String(metadata.title), String(metadata.description)))} />
       <ServiceHero
         tag="AI Assistant"
         title="Trợ Lý AI 24/7 Cho Doanh Nghiệp"

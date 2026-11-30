@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
+import { JsonLd, graph, breadcrumbLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Dịch Vụ Tự Động Hoá",
@@ -168,6 +169,7 @@ const services = [
 export default function ServicesPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"]]))} />
       <section className="relative overflow-hidden bg-dark-bg py-20 sm:py-28">
         <div
           aria-hidden="true"

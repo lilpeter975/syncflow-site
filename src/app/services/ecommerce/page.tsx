@@ -3,6 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import TelegramReport from "@/components/mockups/TelegramReport";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "E-Commerce Automation — Tự Động Hoá Thương Mại Điện Tử",
@@ -53,6 +54,7 @@ const workflow = [
 export default function EcommercePage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/ecommerce"]]), serviceLd("/services/ecommerce", String(metadata.title), String(metadata.description)))} />
       <ServiceHero
         tag="E-Commerce Automation"
         title="Tự Động Hoá Thương Mại Điện Tử"

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ShowcaseList from "@/components/showcase/ShowcaseList";
+import { JsonLd, graph, breadcrumbLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Showcases — Khách Hàng Thành Công",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function ShowcasesPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Case study", "/showcases"]]))} />
       <section className="relative isolate overflow-hidden bg-dark-bg py-20 sm:py-28">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <div className="absolute -top-40 left-1/2 h-[380px] w-[680px] max-w-full -translate-x-1/2 rounded-full bg-primary/30 blur-[120px]" />

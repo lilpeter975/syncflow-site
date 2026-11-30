@@ -1,5 +1,6 @@
 import Link from "next/link";
 import CTAButton from "@/components/CTAButton";
+import { breadcrumbLd } from "@/lib/jsonld";
 
 export interface Faq {
   question: string;
@@ -116,6 +117,10 @@ export default function PostShell({
         author: { "@id": `${SITE}/#org` },
         publisher: { "@id": `${SITE}/#org` },
       },
+      breadcrumbLd([
+        ["Blog", "/blog"],
+        [title, `/blog/${slug}`],
+      ]),
       {
         "@type": "FAQPage",
         mainEntity: faqs.map((f) => ({

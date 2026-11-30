@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CTAButton from "@/components/CTAButton";
+import { JsonLd, graph, breadcrumbLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "AI Tự Động Hoá Cho Doanh Nghiệp Nhỏ Việt Nam — Hướng Dẫn Từ A-Z 2026",
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 export default function BlogPost() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Blog", "/blog"], [String(metadata.title), "/blog/ai-tu-dong-hoa-cho-doanh-nghiep-nho"]]))} />
       <section className="bg-dark-bg py-20 sm:py-28">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex items-center gap-3 justify-center mb-6">

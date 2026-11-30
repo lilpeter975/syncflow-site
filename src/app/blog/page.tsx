@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
+import { JsonLd, graph, breadcrumbLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Blog — Kiến Thức AI Automation",
@@ -77,6 +78,7 @@ const posts = [
 export default function BlogPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Blog", "/blog"]]))} />
       <section className="bg-dark-bg py-20 sm:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading

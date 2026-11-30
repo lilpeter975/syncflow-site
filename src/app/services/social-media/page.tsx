@@ -3,6 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import PostScheduler from "@/components/mockups/PostScheduler";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Social Media Automation — Auto-Post Đa Kênh",
@@ -53,6 +54,7 @@ const platforms = [
 export default function SocialMediaPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/social-media"]]), serviceLd("/services/social-media", String(metadata.title), String(metadata.description)))} />
       <ServiceHero
         tag="Social Media Automation"
         title="Auto-Post Đa Kênh Bằng AI"

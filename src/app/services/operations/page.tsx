@@ -3,6 +3,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import OpsBoard from "@/components/mockups/OpsBoard";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Operations Automation — Tự Động Hoá Vận Hành",
@@ -46,6 +47,7 @@ const features = [
 export default function OperationsPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/operations"]]), serviceLd("/services/operations", String(metadata.title), String(metadata.description)))} />
       <ServiceHero
         tag="Operations Automation"
         title="Tự Động Hoá Vận Hành Nội Bộ"

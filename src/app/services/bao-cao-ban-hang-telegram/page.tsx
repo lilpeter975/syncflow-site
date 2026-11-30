@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import TelegramReport from "@/components/mockups/TelegramReport";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Báo Cáo Bán Hàng Tự Động Qua Telegram — Haravan, Shopee",
@@ -85,6 +86,7 @@ const faqJsonLd = {
 export default function SalesReportTelegramPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/bao-cao-ban-hang-telegram"]]), serviceLd("/services/bao-cao-ban-hang-telegram", String(metadata.title), String(metadata.description)))} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

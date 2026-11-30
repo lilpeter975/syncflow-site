@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import FlowDiagram from "@/components/mockups/FlowDiagram";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Dịch Vụ n8n Việt Nam — Thuê Setup n8n, Nối Zalo, Telegram, Haravan",
@@ -89,6 +90,7 @@ const faqJsonLd = {
 export default function N8nServicePage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/n8n"]]), serviceLd("/services/n8n", String(metadata.title), String(metadata.description)))} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

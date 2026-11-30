@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import TelegramAssistant from "@/components/mockups/TelegramAssistant";
+import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
 
 export const metadata: Metadata = {
   title: "Trợ Lý AI Cá Nhân Trên Telegram Cho Chủ Doanh Nghiệp",
@@ -85,6 +86,7 @@ const faqJsonLd = {
 export default function TelegramAIAssistantPage() {
   return (
     <>
+      <JsonLd data={graph(breadcrumbLd([["Dịch vụ", "/services"], [String(metadata.title), "/services/tro-ly-ai-telegram"]]), serviceLd("/services/tro-ly-ai-telegram", String(metadata.title), String(metadata.description)))} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
