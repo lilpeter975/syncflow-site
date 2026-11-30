@@ -1,5 +1,9 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { beVietnam } from "@/components/home/fonts";
+import { isEnglishPath, twinPath } from "@/lib/i18n";
 
 
 const footerLinks = {
@@ -27,9 +31,30 @@ const footerLinks = {
   ],
 };
 
+const footerLinksEn = {
+  Services: [
+    { label: "All services", href: "/en/services" },
+    { label: "n8n services", href: "/en/services/n8n" },
+  ],
+  Company: [
+    { label: "Pricing", href: "/en/pricing" },
+    { label: "About SyncFlow", href: "/en/about" },
+    { label: "Contact", href: "/en/contact" },
+  ],
+  Contact: [
+    { label: "hello@syncflow.vn", href: "mailto:hello@syncflow.vn" },
+    { label: "+84 839 888 188", href: "tel:+84839888188" },
+    { label: "Ho Chi Minh City, Vietnam", href: "#" },
+  ],
+};
+
 export default function Footer() {
+  const pathname = usePathname();
+  const en = isEnglishPath(pathname);
+  const twin = twinPath(pathname);
+  const columns = en ? footerLinksEn : footerLinks;
   return (
-    <footer className={`${beVietnam.className} relative overflow-hidden border-t border-white/[0.08] bg-[#070B16] text-slate-400`}>
+    <footer lang={en ? "en" : undefined} className={`${beVietnam.className} relative overflow-hidden border-t border-white/[0.08] bg-[#070B16] text-slate-400`}>
       <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/60 to-transparent" />
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:gap-10">
@@ -38,12 +63,13 @@ export default function Footer() {
               <span className="text-white">Sync</span><span className="text-primary-light">Flow</span>
             </span>
             <p className="max-w-xs text-sm leading-relaxed">
-              Tự động hoá doanh nghiệp bằng AI. Giúp doanh nghiệp nhỏ Việt Nam tiết kiệm thời gian,
-              giảm chi phí vận hành và tăng trưởng bền vững.
+              {en
+                ? "AI automation for business. We help small businesses save time, cut operating costs and grow sustainably."
+                : "Tự động hoá doanh nghiệp bằng AI. Giúp doanh nghiệp nhỏ Việt Nam tiết kiệm thời gian, giảm chi phí vận hành và tăng trưởng bền vững."}
             </p>
           </div>
 
-          {Object.entries(footerLinks).map(([title, links]) => (
+          {Object.entries(columns).map(([title, links]) => (
             <div key={title}>
               <h3 className="mb-4 text-sm font-semibold text-white">{title}</h3>
               <ul className="space-y-2.5">
@@ -65,12 +91,21 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm">&copy; 2026 SyncFlow. All rights reserved.</p>
           <div className="flex gap-6 text-sm">
-            <Link href="/faq" className="hover:text-white transition-colors">
-              Chính Sách Bảo Mật
-            </Link>
-            <Link href="/faq" className="hover:text-white transition-colors">
-              Điều Khoản Sử Dụng
-            </Link>
+            {!en && (
+              <>
+                <Link href="/faq" className="hover:text-white transition-colors">
+                  Chính Sách Bảo Mật
+                </Link>
+                <Link href="/faq" className="hover:text-white transition-colors">
+                  Điều Khoản Sử Dụng
+                </Link>
+              </>
+            )}
+            {twin && (
+              <Link href={twin} lang={en ? "vi" : "en"} hrefLang={en ? "vi" : "en"} className="hover:text-white transition-colors">
+                {en ? "Vietnamese" : "English"}
+              </Link>
+            )}
           </div>
         </div>
       </div>

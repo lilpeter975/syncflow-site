@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
+import { viAlternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Bảng Giá Dịch Vụ — Setup + Duy Trì Hàng Tháng",
   description:
     "3 gói dịch vụ tự động hoá: Starter, Growth, Enterprise. Phí setup 1 lần + phí duy trì hàng tháng. Phù hợp mọi quy mô doanh nghiệp.",
+  alternates: viAlternates("/pricing"),
 };
 
 const tiers = [

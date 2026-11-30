@@ -54,3 +54,11 @@ Liên hệ: hello@syncflow.vn · 08 39 888 188 · https://syncflow.vn/contact/
 ## Khác
 - [FAQ — Câu Hỏi Thường Gặp](https://syncflow.vn/faq/): Trả lời các câu hỏi thường gặp về dịch vụ AI automation của SyncFlow: giá cả, thời gian setup, bảo mật, tích hợp.
 - [Liên Hệ — Đăng Ký Demo Miễn Phí](https://syncflow.vn/contact/): Liên hệ SyncFlow để đăng ký tư vấn và demo miễn phí. Phản hồi trong 24 giờ làm việc.
+
+## English
+- [SyncFlow: AI Automation Agency in Vietnam](https://syncflow.vn/en/): English home page. AI automation for small businesses in Vietnam: n8n workflows, Telegram sales reports, chatbots and AI assistants, set up in 1-2 weeks.
+- [AI Automation Services](https://syncflow.vn/en/services/): Overview of services: e-commerce, social media and operations automation, AI assistants, n8n setup, Zalo OA chatbot and Telegram reports.
+- [Hire an n8n Expert](https://syncflow.vn/en/services/n8n/): Done-for-you n8n setup, integrations with Telegram, Google Sheets, Zalo and Haravan, and ongoing maintenance, delivered remotely.
+- [Pricing](https://syncflow.vn/en/pricing/): Starter, Growth and Enterprise plans with a one-time setup fee plus a monthly maintenance fee. Prices shown in USD.
+- [About SyncFlow](https://syncflow.vn/en/about/): SyncFlow is owned and run by Pete Nguyễn in Ho Chi Minh City.
+- [Contact](https://syncflow.vn/en/contact/): Book a free consultation and demo at hello@syncflow.vn or +84 839 888 188 (Vietnam). Replies within 24 working hours.

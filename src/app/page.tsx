@@ -7,6 +7,10 @@ import ProcessSteps from "@/components/home/ProcessSteps";
 import ProofSection from "@/components/home/ProofSection";
 import ServicesGrid from "@/components/home/ServicesGrid";
 import { beVietnam } from "@/components/home/fonts";
+import type { Metadata } from "next";
+import { viAlternates } from "@/lib/i18n";
+
+export const metadata: Metadata = { alternates: viAlternates("") };
 
 export default function HomePage() {
   return (

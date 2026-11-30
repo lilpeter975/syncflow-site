@@ -3,11 +3,13 @@ import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import CTAButton from "@/components/CTAButton";
 import { JsonLd, graph, breadcrumbLd } from "@/lib/jsonld";
+import { viAlternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Dịch Vụ Tự Động Hoá",
   description:
     "4 giải pháp tự động hoá bằng AI: E-commerce, Social Media, Operations, AI Assistant. Phù hợp cho doanh nghiệp nhỏ Việt Nam.",
+  alternates: viAlternates("/services"),
 };
 
 const services = [

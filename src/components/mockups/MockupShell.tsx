@@ -22,9 +22,11 @@ export const CAPTION = "Dữ liệu minh hoạ";
 export default function MockupShell({
   children,
   className = "",
+  caption = CAPTION,
 }: {
   children: ReactNode;
   className?: string;
+  caption?: string;
 }) {
   return (
     <figure className={`relative mx-auto w-full ${className}`}>
@@ -35,7 +37,7 @@ export default function MockupShell({
       />
       <div className="relative">{children}</div>
       <figcaption className="relative mt-3 text-center text-[11px] tracking-wide text-gray-500">
-        {CAPTION}
+        {caption}
       </figcaption>
     </figure>
   );

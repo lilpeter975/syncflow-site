@@ -5,11 +5,13 @@ import CTAButton from "@/components/CTAButton";
 import ServiceHero from "../_components/ServiceHero";
 import FlowDiagram from "@/components/mockups/FlowDiagram";
 import { JsonLd, graph, breadcrumbLd, serviceLd } from "@/lib/jsonld";
+import { viAlternates } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: "Dịch Vụ n8n Việt Nam — Thuê Setup n8n, Nối Zalo, Telegram, Haravan",
   description:
     "Dịch vụ n8n cho doanh nghiệp Việt: thuê setup n8n, kết nối Zalo, Telegram, Haravan, Google Sheet và bảo trì workflow ổn định lâu dài.",
+  alternates: viAlternates("/services/n8n"),
 };
 
 const features = [

@@ -2,10 +2,19 @@
 
 import { useEffect, useState } from "react";
 
-const fmt = new Intl.NumberFormat("vi-VN");
+const formatters = new Map<string, Intl.NumberFormat>();
+const formatterFor = (locale: string) => {
+  const cached = formatters.get(locale);
+  if (cached) return cached;
+  const created = new Intl.NumberFormat(locale);
+  formatters.set(locale, created);
+  return created;
+};
+
+type CountUpProps = { to: number; cycle: number; suffix?: string; prefix?: string; locale?: string };
 
 /** Counts from 0 to `to` each time `cycle` changes (cycle 0 = static final value). */
-export default function CountUp({ to, cycle, suffix = "" }: { to: number; cycle: number; suffix?: string }) {
+export default function CountUp({ to, cycle, suffix = "", prefix = "", locale = "vi-VN" }: CountUpProps) {
   const [value, setValue] = useState(to);
 
   useEffect(() => {
@@ -25,7 +34,8 @@ export default function CountUp({ to, cycle, suffix = "" }: { to: number; cycle:
 
   return (
     <span className="tabular-nums">
-      {fmt.format(value)}
+      {prefix}
+      {formatterFor(locale).format(value)}
       {suffix}
     </span>
   );

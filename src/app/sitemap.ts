@@ -46,6 +46,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/showcases/tu-quay-clip-quang-cao-game",
     "/showcases/nghien-cuu-thi-truong-tu-dong",
     "/showcases/zalo-hen-gio-cho-shop",
+    "/en",
+    "/en/services",
+    "/en/services/n8n",
+    "/en/pricing",
+    "/en/about",
+    "/en/contact",
   ];
 
   return pages.map((page) => ({
